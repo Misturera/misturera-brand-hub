@@ -39,6 +39,7 @@ export type Database = {
           vaga_interesse: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           bairro_cidade: string
           consentimento_lgpd?: boolean
